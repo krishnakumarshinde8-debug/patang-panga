@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.krishna.patangpanga",
+    "sha256_cert_fingerprints": ["A2:72:3E:16:0F:CA:93:88:54:B1:DB:46:5D:38:B4:8B:D5:CC:4D:9C:10:D5:00:C9:B9:7A:7B:21:B8:0D:DC:5D"]
+  }
+}]
